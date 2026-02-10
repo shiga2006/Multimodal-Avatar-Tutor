@@ -1,0 +1,12 @@
+ollama
+langchain
+langchain-ollama
+fastapi
+uvicorn
+streamlit
+gTTS
+pillow
+python-dotenv
+python-multipart
+aiohttp
+aiofiles

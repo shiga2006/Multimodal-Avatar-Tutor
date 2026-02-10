@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+static/uploads/*
+static/audio/*
+models_debug.txt
+list_models.py
+sdk_test.py
+.venv/
+venv/
+node_modules/
+.DS_Store
